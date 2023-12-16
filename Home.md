@@ -1,1 +1,2 @@
-Welcome to the Recentri wiki!
+# ここはなに？
+"Recentri"のドキュメント置き場です。
